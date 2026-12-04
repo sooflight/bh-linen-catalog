@@ -1,0 +1,2945 @@
+{
+"_meta": {
+"source": "BH Linen Wholesale Pricing Sheet (Notion)",
+"pulled": "2026-12-04",
+"tiers": [
+"1-14 yd",
+"15-29 yd",
+"30-59 yd",
+"60+ yd"
+],
+"note": "t = [1-14, 15-29, 30-59] $/yd. c=1 means 60+ yd tier is quote-only (sales@bhlinen.com). Join key is name (matched to Shopify title); s = SKU (secondary)."
+},
+"rows": [
+{
+"n": "Pure Linen Herringbone Fabric 10 oz/y² (Oatmeal)",
+"s": "(LNF-Oatmeal)",
+"t": [
+37.5,
+34.0,
+29.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Lipstick)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.3 oz/y² (Light Mixed-Natural)",
+"s": "LSP-L055",
+"t": [
+26.0,
+24.0,
+22.0
+],
+"c": 0
+},
+{
+"n": "Linen/Cotton Blend Fabric (Off-White/PFD)",
+"s": "LSB-LC00",
+"t": [
+11.0,
+10.0,
+9.0
+],
+"c": 0
+},
+{
+"n": "Linen Novelty Herringbone Yarn-Dyed Stripe Fabric (Spa)",
+"s": "LND-SPA",
+"t": [
+20.0,
+19.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Light Rust)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Gauze Fabric 3.3 oz/y² (Ivory)",
+"s": "LSG-GAUZ",
+"t": [
+14.0,
+13.0,
+12.0
+],
+"c": 0
+},
+{
+"n": "Linen Novelty Herringbone Yarn-Dyed Stripe Fabric (Autumn)",
+"s": "LND-AUTUMN",
+"t": [
+20.0,
+19.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Natural Hexagon Jacquard Fabric",
+"s": "LNJ-HXNT",
+"t": [
+22.0,
+20.0,
+18.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 3.5 oz/y² (White)",
+"s": "LSP-L035",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Lagoon)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Linen/Rayon Blend Fabric (Sky Blue)",
+"s": "LSB-LR00",
+"t": [
+11.0,
+9.0,
+7.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Peach)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Linen Novelty Herringbone Yarn-Dyed Stripe Fabric (Navy)",
+"s": "LND-NAVY",
+"t": [
+20.0,
+19.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric Plaid Windowpane (White)",
+"s": "LNC-WP1I",
+"t": [
+26.0,
+24.0,
+22.0
+],
+"c": 1
+},
+{
+"n": "Linen/Cotton Blend Stretch 2-Tone Fabric (Grey Tweed)",
+"s": "LSB-LCS2",
+"t": [
+13.0,
+11.0,
+10.0
+],
+"c": 0
+},
+{
+"n": "Linen/Cotton Blend Stretch 2-Tone Fabric (Indigo Tweed)",
+"s": "LSB-LCS2",
+"t": [
+13.0,
+11.0,
+10.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Grape Vines Print (Cream)",
+"s": "LNP-LGVI",
+"t": [
+21.0,
+19.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Double Border Floral Print Fabric",
+"s": "LNP-LDBF",
+"t": [
+20.0,
+19.0,
+18.0
+],
+"c": 1
+},
+{
+"n": "Linen/Cotton Blend Fabric 10 oz/y² (Mixed Natural)",
+"s": "LSB-LC10",
+"t": [
+20.0,
+19.0,
+18.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 4.5 oz/y² (Black)",
+"s": "LSP-L045",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 8 oz/y² (Black)",
+"s": "LSP-L080",
+"t": [
+18.0,
+17.0,
+16.0
+],
+"c": 0
+},
+{
+"n": "Linen/Rayon Blend Pronounced Fabric (Brown)",
+"s": "LSB-LRPN",
+"t": [
+12.0,
+10.0,
+9.0
+],
+"c": 0
+},
+{
+"n": "Linen/Cotton Blend Fabric (Blue)",
+"s": "LSB-LC00",
+"t": [
+12.0,
+10.0,
+9.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Yarn-Dyed Shadow Stripe 3-Tone Fabric",
+"s": "",
+"t": [
+24.0,
+22.0,
+20.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 4.5 oz/y² (Pale Yellow)",
+"s": "LSP-L045",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen fabric 10.5oz (Dark Charcoal)",
+"s": "LSP-L105",
+"t": [
+36.0,
+34.0,
+31.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Beach)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Linen/Cotton Blend Fabric 14 oz/y² (Mixed Natural)",
+"s": "LSB-LC14",
+"t": [
+24.0,
+22.0,
+20.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 2-Tone Melange 6 oz/y² (Green/Ivory)",
+"s": "LSP-L060M",
+"t": [
+25.0,
+23.0,
+21.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Pink Glo)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Linen Novelty Herringbone Yarn-Dyed Fabric (Honey)",
+"s": "LNG-HONEY",
+"t": [
+20.0,
+19.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 13.5 oz/y² (Caramel)",
+"s": "LSP-L135",
+"t": [
+32.0,
+30.0,
+28.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 10.5 oz/y² (Olive)",
+"s": "LSP-L105",
+"t": [
+33.0,
+31.0,
+28.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 14.5 oz/y² (Natural)",
+"s": "LSP-L135",
+"t": [
+33.0,
+31.0,
+28.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Dense Flower Embroidered Fabric",
+"s": "LNE-STY1",
+"t": [
+20.0,
+19.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Aqua)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen fabric 10.5oz (Black)",
+"s": "LSP-L105",
+"t": [
+36.0,
+33.0,
+30.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Yarn-Dyed 1/8\" Stripe (Indigo)",
+"s": "LNS-OE3T",
+"t": [
+36.0,
+33.0,
+30.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 5.7 oz/y² (Natural)",
+"s": "LSP-L055",
+"t": [
+26.0,
+24.0,
+22.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (White)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Linen/Cotton Blend Stretch 2-Tone Fabric (Olive Tweed)",
+"s": "LSB-LCS2",
+"t": [
+13.0,
+11.0,
+10.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Yarn-Dyed Quilted Mesh Fabric (Sage/Fuchsia)",
+"s": "LNY-JQDB",
+"t": [
+30.0,
+27.0,
+24.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 2-Tone Melange 4 oz/y² (Natural/Off-White)",
+"s": "LSP-L040M",
+"t": [
+19.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 2-Tone Melange 4 oz/y² (Blue/Off-White)",
+"s": "LSP-L040M",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 10.5 oz/y² (Spa)",
+"s": "LSP-L105",
+"t": [
+33.0,
+31.0,
+28.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Herringbone Fabric 10 oz/y² (White)",
+"s": "(LNF-White)",
+"t": [
+36.0,
+33.0,
+29.0
+],
+"c": 1
+},
+{
+"n": "Linen/Tencel Blend 3.5 oz/y² Fabric (Cream)",
+"s": "LSB-LT35",
+"t": [
+14.0,
+13.0,
+11.0
+],
+"c": 0
+},
+{
+"n": "Linen/Cotton Blend Fabric (Black)",
+"s": "LSB-LC00",
+"t": [
+12.0,
+10.0,
+9.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Grey)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Bluestone)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen 3-Tone Jacquard Stripe Fabric (White/Natural/Blue)",
+"s": "LNY-JS35",
+"t": [
+26.0,
+24.0,
+22.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Vines Print Fabric (Black)",
+"s": "LNP-LVIN",
+"t": [
+18.0,
+17.0,
+16.0
+],
+"c": 1
+},
+{
+"n": "Linen/Rayon Blend Fabric (Black)",
+"s": "LSB-LR00",
+"t": [
+11.0,
+9.0,
+7.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Turquoise)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Yarn-Dyed Quilted Mesh (Grey/Sage)",
+"s": "LNY-JQDB",
+"t": [
+30.0,
+27.0,
+24.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Mustard)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Powder Blue)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Linen/Cotton/Ramie Blend 7 oz (Mixed Natural)",
+"s": "LSB-LRC07",
+"t": [
+13.0,
+12.0,
+11.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric Plaid Windowpane (Ivory)",
+"s": "LNC-WP1I",
+"t": [
+23.0,
+21.0,
+19.0
+],
+"c": 1
+},
+{
+"n": "Linen/Tencel Blend 3.5 oz/y² Fabric (Off-White)",
+"s": "LSB-LT35",
+"t": [
+14.0,
+13.0,
+11.0
+],
+"c": 0
+},
+{
+"n": "Linen/Rayon Blend Vine Print Fabric (Grey)",
+"s": "LNP-LRVI",
+"t": [
+11.0,
+10.0,
+9.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 15.5 oz/y² (Granite)",
+"s": "LSP-L155",
+"t": [
+36.0,
+33.0,
+30.0
+],
+"c": 0
+},
+{
+"n": "Linen/Rayon Blend Basket Weave Fabric (Terracota)",
+"s": "LSB-LRBW",
+"t": [
+11.0,
+10.0,
+8.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 2-Tone Melange 6 oz/y² (Purple/Ivory)",
+"s": "LSP-L060M",
+"t": [
+25.0,
+23.0,
+21.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 7 oz/y² (Turquoise)",
+"s": "LSP-L070",
+"t": [
+19.75,
+18.5,
+17.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Interwoven Squares 4 oz/y² (White)",
+"s": "LNJ-IWSQ",
+"t": [
+24.0,
+22.0,
+19.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Yarn-Dyed 3\" Stripe (Indigo)",
+"s": "LNS-3I3T",
+"t": [
+36.0,
+33.0,
+30.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Long Rice Jacquard Stripe Fabric (Avocado)",
+"s": "LNY-JSLR",
+"t": [
+30.0,
+28.0,
+26.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Large Plaid 3-Tone Yarn-dyed Fabric (Blue)",
+"s": "LNC-BY3T",
+"t": [
+23.0,
+21.0,
+18.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 7.2 oz/y² (Brown)",
+"s": "",
+"t": [
+19.75,
+18.5,
+17.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 18.5 oz/y² (White)",
+"s": "LSP-L185",
+"t": [
+36.0,
+33.0,
+30.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (True Blue)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 7 oz/y² (Mixed Natural)",
+"s": "LSP-L070",
+"t": [
+22.0,
+21.0,
+19.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Yarn-Dyed Quilted Mesh (Black/Terracota)",
+"s": "LNY-JQDB",
+"t": [
+30.0,
+27.0,
+24.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 7 oz/y² (Deepwater)",
+"s": "LSP-L070",
+"t": [
+19.75,
+18.5,
+17.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Houndstooth Checker (Black/Off-White)",
+"s": "",
+"t": [
+28.0,
+26.0,
+22.4
+],
+"c": 1
+},
+{
+"n": "Pure Linen Stitch Stripe Jacquard Fabric (Natural)",
+"s": "LNJ-SSJN",
+"t": [
+36.0,
+33.0,
+30.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 7 oz/y² (Black)",
+"s": "LSP-L070",
+"t": [
+19.75,
+18.5,
+17.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Yarn-Dyed Double Narrow Stripe 2-Tone Fabric",
+"s": "LNS-DN2T",
+"t": [
+26.0,
+24.0,
+22.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 10.5 oz/y² (White)",
+"s": "LSP-L105",
+"t": [
+33.0,
+31.0,
+28.0
+],
+"c": 0
+},
+{
+"n": "Linen Novelty Herringbone Yarn-Dyed Stripe Fabric (Copper)",
+"s": "LND-COPPER",
+"t": [
+20.0,
+19.0,
+18.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Yarn-Dyed Quilted Mesh (Black/Perry)",
+"s": "LNY-JQDB",
+"t": [
+30.0,
+27.0,
+24.0
+],
+"c": 1
+},
+{
+"n": "Linen Novelty Herringbone Yarn-Dyed Fabric (Colonial)",
+"s": "LNG-COLONIAL",
+"t": [
+20.0,
+19.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 18.5 oz/y² (Oyster)",
+"s": "LSP-L185",
+"t": [
+36.0,
+33.0,
+30.0
+],
+"c": 0
+},
+{
+"n": "Linen/Rayon Blend Basket Weave Fabric (Navy)",
+"s": "LSB-LRBW",
+"t": [
+11.0,
+10.0,
+8.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 3.5 oz/y² (Black)",
+"s": "LSP-L035",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Houndstooth Checker (Navy/Off-White)",
+"s": "",
+"t": [
+28.0,
+26.0,
+24.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen 3-Tone Jacquard Stripe Fabric (Blue/Green/White)",
+"s": "LNY-JS35",
+"t": [
+26.0,
+24.0,
+22.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Gauze Fabric 2.5 oz/y² (White)",
+"s": "LSG-GAUZ",
+"t": [
+15.0,
+14.0,
+13.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 10.5 oz/y² (Oatmeal)",
+"s": "LSP-L105",
+"t": [
+34.0,
+31.0,
+29.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Performance Fabric 10.5 oz/y² (Grey)",
+"s": "LSP-PRF10",
+"t": [
+40.0,
+37.0,
+34.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Houndstooth Checker (Turquoise/Off-White)",
+"s": "",
+"t": [
+28.0,
+26.0,
+24.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Dark Chocolate)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Linen/Rayon Blend Basket Weave Fabric (Salmon)",
+"s": "LSB-LRBW",
+"t": [
+11.0,
+10.0,
+8.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 4.5 oz/y² (Light Grey)",
+"s": "LSP-L045",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Linen/Rayon Blend Rustic Fabric (Natural)",
+"s": "LSB-LRRL",
+"t": [
+14.0,
+13.0,
+12.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 10 oz/y² (Natural Royalty Edition)",
+"s": "LSP-L100R",
+"t": [
+36.0,
+34.0,
+31.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Natural)",
+"s": "LSP-L055",
+"t": [
+19.75,
+18.5,
+16.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Tile Flower Embroidered Fabric",
+"s": "LNE-STY2",
+"t": [
+20.0,
+19.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 2-Tone Melange 5 oz/y² (Charcoal/Off-White)",
+"s": "LSP-L050M",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 8 oz/y² (White)",
+"s": "LSP-L080",
+"t": [
+19.0,
+18.0,
+17.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Fawn)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Blush)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 7 oz/y² (Chocolate)",
+"s": "LSP-L070",
+"t": [
+19.75,
+18.5,
+17.0
+],
+"c": 0
+},
+{
+"n": "Linen/Cotton Blend Fabric (Sage)",
+"s": "LSB-LC00",
+"t": [
+12.0,
+10.0,
+9.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 7 oz/y² (Royal Blue)",
+"s": "LSP-L070",
+"t": [
+19.75,
+18.5,
+17.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Windmill Interwoven 2-Tone (Black/Slate)",
+"s": "",
+"t": [
+27.0,
+25.0,
+23.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 10.5 oz/y² (Golden Hour)",
+"s": "LSP-L105",
+"t": [
+33.0,
+31.0,
+28.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Yarn-Dyed 1/4\" Stripe 2-Tone (Natural/Off-White)",
+"s": "LNS-QINS",
+"t": [
+22.5,
+21.0,
+19.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 7 oz/y² (Stone)",
+"s": "LSP-L070",
+"t": [
+19.75,
+19.0,
+17.0
+],
+"c": 0
+},
+{
+"n": "Linen Novelty Herringbone Yarn-Dyed Stripe Fabric (Ocean)",
+"s": "LND-OCEAN",
+"t": [
+20.0,
+19.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 18.5 oz/y² (Mixed-Natural)",
+"s": "LSP-L185",
+"t": [
+40.0,
+37.0,
+34.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 2-Tone Melange 6 oz/y² (Charcoal/Ivory)",
+"s": "LSP-L060M",
+"t": [
+25.0,
+23.0,
+21.0
+],
+"c": 0
+},
+{
+"n": "Linen/Cotton Blend Purplish Balls Print Fabric",
+"s": "LNP-LCPB",
+"t": [
+11.0,
+10.0,
+9.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 3.5 oz/y² (Natural)",
+"s": "LSP-L035",
+"t": [
+26.0,
+24.0,
+22.0
+],
+"c": 0
+},
+{
+"n": "Linen/Silk Blend Fabric (Lime)",
+"s": "LSB-LS00",
+"t": [
+20.0,
+19.0,
+18.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 7 oz/y² (Tan)",
+"s": "LSP-L070",
+"t": [
+19.75,
+18.5,
+17.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Yarn-Dyed Quilted Mesh (Grey/Fuschia)",
+"s": "LNY-JQDB",
+"t": [
+30.0,
+27.0,
+24.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 3.5 oz/y² (Ivory PFD)",
+"s": "LSP-L035",
+"t": [
+16.0,
+15.0,
+14.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 2-Tone Melange 4 oz/y² (Lavender/Red)",
+"s": "LSP-L040M",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² Double Width (White)",
+"s": "LSP-L055DW",
+"t": [
+34.0,
+32.0,
+28.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 7 oz/y² (White)",
+"s": "LSP-L070",
+"t": [
+19.75,
+18.5,
+17.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen 3-Tone Jacquard Stripe Fabric (Aqua/Indigo/Yellow)",
+"s": "LNY-JS35",
+"t": [
+26.0,
+24.0,
+22.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Napa)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Sangria)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Herringbone Fabric 10 oz/y² (Off-White)",
+"s": "(LNF-Ivory)",
+"t": [
+36.0,
+33.0,
+29.0
+],
+"c": 1
+},
+{
+"n": "Linen/Cotton Blend Fabric (Navy)",
+"s": "LSB-LC00",
+"t": [
+12.0,
+10.0,
+9.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen 3-Tone Jacquard Stripe Fabric (Lavender/Plum/Black)",
+"s": "LNY-JS35",
+"t": [
+26.0,
+24.0,
+22.0
+],
+"c": 1
+},
+{
+"n": "Linen Novelty Herringbone Yarn-Dyed Stripe Fabric (Grape)",
+"s": "LND-GRAPE",
+"t": [
+20.0,
+19.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Milkglass)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 3.5 oz/y² (Mixed Natural)",
+"s": "LSP-L035",
+"t": [
+19.75,
+18.5,
+17.0
+],
+"c": 0
+},
+{
+"n": "Linen/Cotton Blend Corduroy Fabric (Ivory PFD)",
+"s": "LNJ-LCCR",
+"t": [
+14.0,
+13.0,
+12.0
+],
+"c": 1
+},
+{
+"n": "Pure Novelty Linen Old Europe in Sage Print Fabric 10.5 oz/y²",
+"s": "(LNP-LOES)",
+"t": [
+26.0,
+24.0,
+21.0
+],
+"c": 1
+},
+{
+"n": "Linen/Cotton Blend Sweet Peas Print Fabric",
+"s": "LNP-LCSP",
+"t": [
+13.0,
+12.0,
+11.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Herringbone Fabric 10 oz/y² (Natural)",
+"s": "LNF-Natural",
+"t": [
+37.5,
+34.0,
+29.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Misty)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Yarn-Dyed 1/4\" Stripe 2-Tone (Black/Off-White)",
+"s": "LNS-QINS",
+"t": [
+22.5,
+21.0,
+19.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Windmill Interwoven 2-Tone (Brown/Mocha)",
+"s": "",
+"t": [
+27.0,
+25.0,
+22.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Windmill Interwoven 2-Tone (Black/Off-White)",
+"s": "",
+"t": [
+27.0,
+25.0,
+23.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 10.5 oz/y² (Natural)",
+"s": "LSP-L105",
+"t": [
+36.0,
+33.0,
+28.0
+],
+"c": 0
+},
+{
+"n": "Linen/Cotton Blend Corduroy Fabric (Black)",
+"s": "LNJ-LCCR",
+"t": [
+16.0,
+15.0,
+14.0
+],
+"c": 1
+},
+{
+"n": "Linen/Cotton Blend Stretch 2-Tone Fabric (Sage Tweed)",
+"s": "LSB-LCS2",
+"t": [
+13.0,
+11.0,
+10.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Brown)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Linen Novelty Herringbone Yarn-Dyed Fabric (Azure)",
+"s": "LNG-AZURE",
+"t": [
+20.0,
+19.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Linen/Cotton Blend Stretch 2-Tone Fabric (Pink Tweed)",
+"s": "LSB-LCS2",
+"t": [
+13.0,
+11.0,
+10.0
+],
+"c": 0
+},
+{
+"n": "Linen Novelty Herringbone Yarn-Dyed Stripe Fabric (Snow)",
+"s": "LND-SNOW",
+"t": [
+20.0,
+19.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Bubble Gum)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Herringbone Fabric 5.5 oz/y² (Ivory)",
+"s": "LNJ-HBIV",
+"t": [
+22.5,
+21.0,
+19.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Wheatgrass)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Clay)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Linen/Rayon Blend Fabric (Coral)",
+"s": "LSB-LR00",
+"t": [
+11.0,
+9.0,
+7.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Houndstooth Checker (Black/Slate)",
+"s": "",
+"t": [
+28.0,
+26.0,
+24.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 18.5 oz/y² (Camel)",
+"s": "LSP-L185",
+"t": [
+36.0,
+33.0,
+30.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Batique Print Fabric (Indigo)",
+"s": "LNP-LBQI",
+"t": [
+26.0,
+24.0,
+22.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 4.5 oz/y² (Ivory PFD)",
+"s": "LSP-L045",
+"t": [
+16.0,
+15.0,
+14.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Ivory PFD)",
+"s": "LSP-L055",
+"t": [
+17.0,
+16.0,
+14.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Yarn-Dyed 1/8\" Stripe (French Navy)",
+"s": "LNS-OE3T",
+"t": [
+36.0,
+33.0,
+30.0
+],
+"c": 1
+},
+{
+"n": "Linen/Rayon Blend Yarn-Dyed Uneven Stripe 2-Tone Fabric",
+"s": "LNS-YDUE",
+"t": [
+18.0,
+17.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Wild Berry)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 15.5 oz/y² (Gunmetal)",
+"s": "LSP-L155",
+"t": [
+36.0,
+33.0,
+30.0
+],
+"c": 0
+},
+{
+"n": "Linen/Cotton Blend Fabric 2-Tone (Natural/Ivory)",
+"s": "LSB-LC00",
+"t": [
+13.0,
+12.0,
+10.0
+],
+"c": 0
+},
+{
+"n": "Linen/Rayon Spirit 1inch Checker Mesh Fabric (White)",
+"s": "LNC-LRSC",
+"t": [
+14.0,
+12.0,
+11.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Vines Print Fabric (Sage)",
+"s": "LNP-LVIN",
+"t": [
+18.0,
+17.0,
+16.0
+],
+"c": 1
+},
+{
+"n": "Linen/Rayon Blend Herringbone Fabric 5 oz/y² (Off-White)",
+"s": "LNJ-HBOW",
+"t": [
+18.0,
+17.0,
+15.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen 3-Tone Jacquard Stripe Fabric (Lavender/Plum/Olive)",
+"s": "LNY-JS35",
+"t": [
+26.0,
+24.0,
+22.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 3.5 oz/y² (Peach)",
+"s": "LSP-L035",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz (Cobalt Blue)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Mademoiselle Print Fabric",
+"s": "LNP-LMDM",
+"t": [
+18.75,
+17.0,
+16.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Vines Print Fabric (Shadow)",
+"s": "LNP-LVIN",
+"t": [
+18.0,
+17.0,
+16.0
+],
+"c": 1
+},
+{
+"n": "Linen/Rayon Blend Jacquard Yarn-Dyed 45 Degree Fabric",
+"s": "LNJ-IN45",
+"t": [
+22.0,
+21.0,
+19.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Long Rice Jacquard Stripe Fabric (Ivory)",
+"s": "LNY-JSLR",
+"t": [
+30.0,
+28.0,
+26.0
+],
+"c": 1
+},
+{
+"n": "Linen/Cotton Blend Stretch (Dusty Rose)",
+"s": "LSB-LCS1",
+"t": [
+12.0,
+11.0,
+10.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 18.5 oz/y² (Cocoa)",
+"s": "LSP-L185",
+"t": [
+36.0,
+33.0,
+30.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Camel)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 2-Tone Melange 4 oz/y² (Navy/Off-White)",
+"s": "LSP-L040M",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Gauze Fabric 5 oz/y² (Off-White)",
+"s": "LSG-GAUZ5",
+"t": [
+16.0,
+15.0,
+14.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 3.5 oz/y² (Sky Blue)",
+"s": "LSP-L035",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Yarn-Dyed Heavyweight Stripe 2-Tone Fabric",
+"s": "LNS-HW2T",
+"t": [
+40.0,
+37.0,
+34.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen 7 oz/y² Mesh Fabric (Cream)",
+"s": "LNJ-LHM7",
+"t": [
+18.0,
+17.0,
+16.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 10.5 oz/y² (Navy)",
+"s": "LSP-L105",
+"t": [
+33.0,
+31.0,
+28.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Foliage Embroidered Fabric (Ivory/Natural)",
+"s": "LNE-STY3",
+"t": [
+20.0,
+19.0,
+18.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Yarn-Dyed Quilted Mesh (Black/White)",
+"s": "LNY-JQDB",
+"t": [
+30.0,
+27.0,
+24.0
+],
+"c": 1
+},
+{
+"n": "Linen/Rayon Blend Bamboo Print Fabric",
+"s": "LNP-LRBB",
+"t": [
+11.0,
+10.0,
+9.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Yarn-Dyed Quilted Mesh (Black/Avocado)",
+"s": "LNY-JQDB",
+"t": [
+30.0,
+27.0,
+24.0
+],
+"c": 1
+},
+{
+"n": "Linen/Cotton/Viscose Blend 11.5 oz/y² Fabric (Eggshell)",
+"s": "LSB-LCV115",
+"t": [
+21.0,
+20.0,
+19.0
+],
+"c": 0
+},
+{
+"n": "Linen Novelty Herringbone Yarn-Dyed Fabric (Spa)",
+"s": "LNG-SPA",
+"t": [
+20.0,
+19.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 4.5 oz/y² (Natural Stone Washed)",
+"s": "LSP-L045",
+"t": [
+26.0,
+25.0,
+23.0
+],
+"c": 0
+},
+{
+"n": "Linen/Cotton Blend Stretch 2-Tone Fabric (Lavender Tweed)",
+"s": "LSB-LCS2",
+"t": [
+13.0,
+11.0,
+10.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Fossil)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Interwoven Squares 4 oz/y² (Ivory)",
+"s": "LNJ-IWSQ",
+"t": [
+23.0,
+21.0,
+19.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Diamond Jacquard Fabric 4 oz/y² (Ivory)",
+"s": "LNJ-DGEM",
+"t": [
+22.0,
+21.0,
+19.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Long Rice Jacquard Stripe Fabric (Terracota)",
+"s": "LNY-JSLR",
+"t": [
+32.0,
+29.0,
+26.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 3.5 oz/y² (Periwinkle)",
+"s": "LSP-L035",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Mixed-Natural)",
+"s": "LSP-L055",
+"t": [
+19.75,
+18.5,
+16.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 2-Tone Melange 6 oz/y² (Gold/Ivory)",
+"s": "LSP-L060M",
+"t": [
+25.0,
+23.0,
+21.0
+],
+"c": 0
+},
+{
+"n": "Linen/Silk Blend Fabric (Clay)",
+"s": "LSB-LS00",
+"t": [
+20.0,
+19.0,
+18.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 10 oz/y² (Natural)",
+"s": "LSP-L100",
+"t": [
+28.0,
+27.0,
+25.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Crinkled Gauze Fabric",
+"s": "",
+"t": [
+18.0,
+16.0,
+15.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 7 oz/y² (Coral)",
+"s": "LSP-L070",
+"t": [
+19.75,
+18.5,
+17.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Bluegreen)",
+"s": "LSP-L055SW",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Linen/Cotton Blend 7 oz/y² Fabric (Oatmeal)",
+"s": "LSB-LC07",
+"t": [
+14.0,
+13.0,
+12.0
+],
+"c": 0
+},
+{
+"n": "Linen/Rayon Blend Fabric (Navy)",
+"s": "LSB-LR00",
+"t": [
+11.0,
+9.0,
+7.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Dusty Violet)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Oregano)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 2-Tone Melange 11.5 oz/y² (Tan/Off-White)",
+"s": "LSP-L115M",
+"t": [
+40.0,
+37.0,
+34.0
+],
+"c": 0
+},
+{
+"n": "Linen Novelty Herringbone Yarn-Dyed Stripe Fabric (Flax)",
+"s": "LND-FLAX",
+"t": [
+20.0,
+19.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Yarn-Dyed Wide Stripe 2-Tone Fabric",
+"s": "LNS-PARS",
+"t": [
+22.5,
+21.0,
+19.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Performance Fabric 10.5 oz/y² (Ivory)",
+"s": "LSP-PRF10",
+"t": [
+40.0,
+37.0,
+34.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 7.5 oz/y² (Teal)",
+"s": "LSP-L070",
+"t": [
+22.0,
+20.0,
+18.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 10.5 oz/y² (Yellow)",
+"s": "LSP-L105",
+"t": [
+32.0,
+30.0,
+28.0
+],
+"c": 0
+},
+{
+"n": "Linen/Rayon Spirit 1inch Checker Mesh Fabric (Natural)",
+"s": "LNC-LRSC",
+"t": [
+14.0,
+12.0,
+11.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Gauze Fabric 2.5 oz/y² Ivory",
+"s": "LSG-GAUZ",
+"t": [
+14.0,
+13.0,
+12.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Matched Yarn-Dyed Stripe (Blue Tweed)",
+"s": "LNY-IRST",
+"t": [
+22.0,
+20.0,
+18.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Grape Vines Print (Indigo)",
+"s": "LNP-LGVI",
+"t": [
+21.0,
+19.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Black)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Rustic Plaid 3-Tone Mesh (Dusk)",
+"s": "LNC-R3TM",
+"t": [
+25.0,
+23.0,
+20.0
+],
+"c": 1
+},
+{
+"n": "Linen/Cotton/Viscose Blend 11.5 oz/y² Fabric (Driftwood)",
+"s": "LSB-LCV115",
+"t": [
+21.0,
+20.0,
+19.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Gauze Fabric 2.5 oz/y² (Natural)",
+"s": "LSG-GAUZ",
+"t": [
+15.0,
+14.0,
+13.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Yellow)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Rouge)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 15.5 oz/y² (Cement)",
+"s": "LSP-L155",
+"t": [
+40.0,
+37.0,
+34.0
+],
+"c": 0
+},
+{
+"n": "Linen/Cotton Blend Fabric (Rust)",
+"s": "LSB-LC00",
+"t": [
+12.0,
+10.0,
+9.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Deepwater)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 7 oz/y² (Off-White PFD)",
+"s": "LSP-L070",
+"t": [
+19.0,
+18.0,
+17.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Earth)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Rustic Plaid 3-Tone Mesh (Green)",
+"s": "LNC-R3TM",
+"t": [
+25.0,
+23.0,
+20.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 2-Tone Melange 4 oz/y² (Red/Off-White)",
+"s": "LSP-L040M",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Linen/Cotton Blend Fabric 12.8oz/y² (Off-White)",
+"s": "LSB-LC128",
+"t": [
+24.0,
+22.0,
+20.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Honeysuckle)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Matched Yarn-Dyed Stripe (Green Tweed)",
+"s": "LNY-IRST",
+"t": [
+22.0,
+20.0,
+18.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 2-Tone Melange 5 oz/y² (Black/Off-White)",
+"s": "LSP-L050M",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Linen/Cotton Blend Fabric (Snow White)",
+"s": "LSB-LC00",
+"t": [
+12.0,
+10.0,
+9.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 15.5 oz/y² (Dark Natural)",
+"s": "LSP-L155",
+"t": [
+40.0,
+37.0,
+34.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Spacian Print Fabric (Blue)",
+"s": "LNP-LBSP",
+"t": [
+21.0,
+19.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Atomic)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 4.5 oz/y² (Dusty Green)",
+"s": "LSP-L045",
+"t": [
+18.0,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 4.5 oz/y² (White)",
+"s": "LSP-L045",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Linen Novelty Herringbone Yarn-Dyed Fabric (Royal)",
+"s": "LNG-ROYAL",
+"t": [
+20.0,
+19.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Long Rice Jacquard Stripe Fabric (Black)",
+"s": "LNY-JSLR",
+"t": [
+32.0,
+30.0,
+27.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Khaki)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Performance Fabric 10.5 oz/y² (Snow White)",
+"s": "LSP-PRF10",
+"t": [
+40.0,
+37.0,
+34.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 8 oz/y² (Slate)",
+"s": "LSP-L080",
+"t": [
+19.0,
+18.0,
+17.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 2-Tone Melange 4 oz/y² (Black/Off-White)",
+"s": "LSP-L040M",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Linen/Rayon Blend Fabric (Lavender)",
+"s": "LSB-LR00",
+"t": [
+11.0,
+9.0,
+7.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Pewter)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Long Rice Jacquard Stripe Fabric (Perry)",
+"s": "LNY-JSLR",
+"t": [
+30.0,
+28.0,
+26.0
+],
+"c": 1
+},
+{
+"n": "Linen/Cotton Blend Fabric (Indigo)",
+"s": "LSB-LC00",
+"t": [
+12.0,
+10.0,
+9.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Lime)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 2.5 oz/y² (Ivory PFD)",
+"s": "LSP-L025",
+"t": [
+16.0,
+15.0,
+14.0
+],
+"c": 0
+},
+{
+"n": "Linen/Rayon Blend Fabric (Pink)",
+"s": "LSB-LR00",
+"t": [
+11.0,
+9.0,
+7.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Foliage Embroidered Fabric (White/Sand)",
+"s": "LNE-STY3",
+"t": [
+20.0,
+19.0,
+18.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 7 oz/y² (Natural)",
+"s": "LSP-L070",
+"t": [
+22.0,
+21.0,
+19.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Greystone)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Puff Floral Print",
+"s": "LNP-LPUF",
+"t": [
+18.0,
+17.0,
+15.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 7 oz/y² (Charcoal)",
+"s": "LSP-L070",
+"t": [
+19.75,
+18.5,
+17.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Matched Yarn-Dyed Stripe (5-Tone Tweed)",
+"s": "LNY-IRST",
+"t": [
+22.0,
+20.0,
+18.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² Double Width (Ivory)",
+"s": "LSP-L055DW",
+"t": [
+34.0,
+32.0,
+28.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 7 oz/y² (Sageish Natural)",
+"s": "LSP-L070",
+"t": [
+24.0,
+23.0,
+21.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 18.5 oz/y² (Mushroom)",
+"s": "(LSP-L185)",
+"t": [
+36.0,
+33.0,
+30.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Yarn-Dyed Quilted Mesh (White/Beige)",
+"s": "LNY-JQDB",
+"t": [
+30.0,
+27.0,
+24.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Yarn-Dyed Stripe 3-Tone Fabric",
+"s": "",
+"t": [
+26.0,
+24.0,
+22.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 10.5 oz/y² (Off-White PFD)",
+"s": "LSP-L105",
+"t": [
+32.0,
+30.0,
+28.0
+],
+"c": 0
+},
+{
+"n": "Linen/Cotton Blend Stretch 2-Tone Fabric (Aqua Tweed)",
+"s": "LSB-LCS2",
+"t": [
+13.0,
+11.0,
+10.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 15.5 oz/y² (Black)",
+"s": "LSP-L155",
+"t": [
+40.0,
+37.0,
+34.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Gauze Fabric 2.5 oz/y² (Oatmeal)",
+"s": "LSG-GAUZ",
+"t": [
+15.0,
+14.0,
+13.0
+],
+"c": 0
+},
+{
+"n": "Linen/Silk Blend Fabric (Tomato)",
+"s": "LSB-LS00",
+"t": [
+20.0,
+19.0,
+18.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Navy)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Houndstooth Plaid 2-Tone (Brown/Mocha)",
+"s": "LNY-HP2T",
+"t": [
+29.0,
+27.0,
+23.0
+],
+"c": 1
+},
+{
+"n": "Linen/Rayon Blend Pronounced Fabric (Salmon)",
+"s": "LSB-LRPN",
+"t": [
+12.0,
+10.0,
+9.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 2-Tone Melange 5 oz/y² (Brown/Off-White)",
+"s": "LSP-L050M",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Yarn-Dyed Quilted Mesh (White/Sage)",
+"s": "LNY-JQDB",
+"t": [
+30.0,
+27.0,
+24.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Artistic Daisy Print (Red)",
+"s": "LNP-LRAD",
+"t": [
+21.0,
+19.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Linen/Cotton Blend Jacquard Stripe Fabric (Brown)",
+"s": "LNP-LCJY",
+"t": [
+15.0,
+14.0,
+12.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 7 oz/y² (Rust)",
+"s": "LSP-L070",
+"t": [
+19.75,
+18.5,
+17.0
+],
+"c": 0
+},
+{
+"n": "Linen/Cotton Blend Stretch Fabric (Ivory PFD)",
+"s": "",
+"t": [
+13.0,
+12.0,
+11.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen 7 oz/y² Mesh Fabric (Off-White)",
+"s": "LNJ-LHM7",
+"t": [
+18.0,
+17.0,
+16.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen 2-Tone Houndstooth LargeCheck Fabric",
+"s": "LNJ-HLMM",
+"t": [
+36.0,
+33.0,
+30.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Forest Green)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Royal Purple)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Linen/Rayon Blend Pronounced Fabric (Mocha)",
+"s": "LSB-LRPN",
+"t": [
+12.0,
+10.0,
+9.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Saffron)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Linen/Silk Blend Fabric (Wheat)",
+"s": "LSB-LS00",
+"t": [
+20.0,
+19.0,
+18.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Matched Yarn-Dyed Stripe (Black Tweed)",
+"s": "LNY-IRST",
+"t": [
+22.0,
+20.0,
+18.0
+],
+"c": 1
+},
+{
+"n": "Linen/Silk Blend Fabric (Burgundy)",
+"s": "LSB-LS00",
+"t": [
+20.0,
+19.0,
+18.0
+],
+"c": 0
+},
+{
+"n": "Linen Novelty Herringbone Yarn-Dyed Fabric (Lilac)",
+"s": "LNG-LILAC",
+"t": [
+20.0,
+19.0,
+17.0
+],
+"c": 1
+},
+{
+"n": "Pure Linen Fabric 8 oz/y² (Ivory)",
+"s": "LSP-L080",
+"t": [
+17.0,
+16.0,
+15.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 5.5 oz/y² (Tomato)",
+"s": "LSP-L055",
+"t": [
+18.75,
+17.5,
+15.5
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 2-Tone Melange 6 oz/y² (Grey/Ivory)",
+"s": "LSP-L060M",
+"t": [
+25.0,
+23.0,
+21.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 18.5 oz/y² (Natural)",
+"s": "(LSP-L185)",
+"t": [
+36.0,
+33.0,
+30.0
+],
+"c": 0
+},
+{
+"n": "Pure Linen Fabric 10.5 oz/y² (Sage)",
+"s": "LSP-L105",
+"t": [
+33.0,
+31.0,
+28.0
+],
+"c": 0
+},
+{
+"n": "Linen/Rayon Blend Pronounced Fabric (Berry)",
+"s": "LSB-LRPN",
+"t": [
+12.0,
+10.0,
+9.0
+],
+"c": 0
+},
+{
+"n": "Linen/Rayon Blend Rustic Fabric (Off-White)",
+"s": "LSB-LRRL",
+"t": [
+13.0,
+12.0,
+11.0
+],
+"c": 0
+}
+]
+}
