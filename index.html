@@ -664,7 +664,7 @@ document.querySelectorAll('.card').forEach(card=>{
  const strip=card.querySelector('.strip'), cap=card;
  const lbl=card.querySelector('.lbl'), chips=card.querySelector('.chips'), desc=card.querySelector('.desc'), ci=card.querySelector('.ci');
  const multi=card.dataset.multi==='1';
- function paint(i){const s=slides[i];if(!s)return;if(multi&&lbl)lbl.textContent=s.label;chips.innerHTML=(s.chips||[]).map(c=>'<span class="chip">'+c.replace(/[&<>]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[m]))+'</span>').join('');desc.textContent=s.desc;if(ci)ci.textContent=i+1;}
+ function paint(i){const s=slides[i];if(!s)return;if(multi&&lbl)lbl.textContent=s.label;chips.innerHTML=(s.chips||[]).map(c=>'<span class="chip">'+c.replace(/[&<>]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[m]))+'</span>').join('');desc.textContent=s.desc;if(ci)ci.textContent=i+1;var pv=card.querySelector('.pv'),nx=card.querySelector('.nx');if(pv)pv.style.visibility=i<=0?'hidden':'visible';if(nx)nx.style.visibility=i>=slides.length-1?'hidden':'visible';}
  if(!multi)return;
  const slideEls=[...strip.children];
  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){paint(slideEls.indexOf(e.target));}});},{root:strip,threshold:0.6});
