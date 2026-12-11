@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Fabric details · BH Linen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&family=Oswald:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#3a3326;--mut:#8a7f69;--line:#e7dfce;--bg:#f7f2e9;--card:#fff;--accent:#7e6a44;--accent-soft:#efe7d6;--good:#2e7350;--good-soft:#e1efe6;--warn:#99590a;--warn-soft:#f8ead2;--late:#ad3a31}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"Schibsted Grotesk",system-ui,sans-serif;font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased}
+button,input,textarea{font:inherit;color:inherit}
+.wrap{max-width:680px;margin:0 auto;padding:14px 14px 90px}
+header{display:flex;align-items:center;gap:12px;padding:6px 0 12px}
+header img{height:24px;width:auto}
+header span{margin-left:auto;font-size:13px;color:var(--mut)}
+h1{font-family:Oswald,sans-serif;font-weight:600;font-size:26px;letter-spacing:.02em;text-transform:uppercase;margin:6px 0 2px}
+.lead{color:var(--mut);font-size:14.5px;margin:0 0 14px}
+.prog{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:14px;position:sticky;top:6px;z-index:5;box-shadow:0 2px 10px rgba(58,51,38,.06)}
+.prog .row{display:flex;justify-content:space-between;align-items:baseline;font-size:14px}
+.prog b{font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:18px}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;background:var(--good);border-radius:3px;transition:width .4s}
+h2{font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--mut);font-weight:600;margin:22px 2px 8px;display:flex;gap:8px}
+h2 small{font-family:"IBM Plex Mono",monospace;letter-spacing:0;font-weight:400}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px}
+.top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start}
+.thumb{width:62px;height:62px;border-radius:12px;object-fit:cover;background:var(--accent-soft);display:block}
+.thumb.none{display:grid;place-items:center;font-size:22px;color:var(--accent)}
+.title{font-weight:600;font-size:16.5px;line-height:1.3}
+.q{font-size:14.5px;margin-top:3px}
+.now{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--mut);margin-top:5px;overflow-wrap:anywhere}
+.view{font-size:13px;color:var(--accent)}
+.field{margin-top:14px}
+.flabel{font-size:13px;font-weight:600;color:var(--mut);margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 13px;font-size:14.5px;cursor:pointer;min-height:40px;line-height:1.2}
+.chip[aria-checked="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip.other[aria-checked="true"]{background:var(--accent);border-color:var(--accent)}
+input[type=text],input[type=password],textarea{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff;font-size:16px}
+input:focus,textarea:focus,.chip:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+textarea{min-height:70px;resize:vertical}
+.otherbox{margin-top:8px}
+details.note{margin-top:12px}
+details.note summary{cursor:pointer;color:var(--accent);font-size:14px;list-style:none}
+details.note summary::-webkit-details-marker{display:none}
+details.note textarea{margin-top:8px}
+.actions{display:flex;align-items:center;gap:10px;margin-top:14px}
+.save{border:0;border-radius:10px;padding:11px 20px;background:var(--accent);color:#fff;font-weight:600;cursor:pointer;font-size:15px}
+.save:disabled{opacity:.4;cursor:default}
+.msg{font-size:13.5px;color:var(--mut)}
+.msg.err{color:var(--late)}
+.status{display:inline-block;font-size:12px;font-weight:600;border-radius:6px;padding:2px 8px;margin-top:6px}
+.status.saved{background:var(--warn-soft);color:var(--warn)}
+.status.applied{background:var(--good-soft);color:var(--good)}
+.done .sum{font-size:14px;margin-top:6px}
+.done .sum div{overflow-wrap:anywhere}
+.edit{background:none;border:0;color:var(--accent);text-decoration:underline;cursor:pointer;padding:0;font-size:14px;margin-left:8px}
+.gate{max-width:360px;margin:16vh auto 0;text-align:center}
+.gate img{height:30px;margin-bottom:18px}
+.gate form{display:flex;gap:8px;margin-top:14px}
+.gate input{text-align:center;letter-spacing:.3em;font-family:"IBM Plex Mono",monospace}
+.allclear{text-align:center;color:var(--mut);padding:18px}
+.allclear b{display:block;color:var(--good);font-size:18px;margin-bottom:4px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div id="gate" class="gate" hidden>
+  <img src="logo.png" alt="BH Linen">
+  <div style="font-weight:600;font-size:18px">Fabric details</div>
+  <div class="lead" style="margin-top:4px">Enter the PIN to continue.</div>
+  <form id="pinform"><input id="pin" type="password" inputmode="numeric" autocomplete="current-password" maxlength="12" aria-label="PIN" placeholder="PIN"><button class="save" type="submit">Open</button></form>
+  <div id="pinmsg" class="msg err" style="margin-top:10px"></div>
+</div>
+
+<div id="app" class="wrap" hidden>
+  <header><img src="logo.png" alt="BH Linen"><span id="sync"></span></header>
+  <h1>Fabric details</h1>
+  <p class="lead">Tap an answer and press Save. Use <b>Other</b> if none fit. Nothing changes on bhlinen.com until Soof checks it.</p>
+  <div class="prog"><div class="row"><span><b id="pdone">0</b> of <span id="ptot">0</span> answered</span><span id="pleft" class="msg"></span></div><div class="bar"><i id="pbar" style="width:0"></i></div></div>
+  <div id="list"></div>
+  <h2 id="donehead" hidden>Answered <small id="donect"></small></h2>
+  <div id="donelist"></div>
+</div>
+
+<script>
+(function(){
+"use strict";
+var PIN_KEY="bh-admin-pin",pin="",GAPS=[],ANS={},editing={},draft={};
+var $=function(id){return document.getElementById(id);};
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];});}
+function ago(ts){var m=Math.round((Date.now()-new Date(ts))/60000);if(!(m>=0))return "";if(m<1)return "just now";if(m<60)return m+" min ago";var h=Math.round(m/60);if(h<24)return h+" h ago";return new Date(ts).toLocaleDateString(undefined,{month:"short",day:"numeric"});}
+function api(method,body){return fetch("/api/answers",{method:method,headers:{"x-pin":pin,"content-type":"application/json"},body:body?JSON.stringify(body):undefined}).then(function(r){return r.json().catch(function(){return {};}).then(function(j){if(!r.ok){var e=new Error(j.error||("Error "+r.status));e.status=r.status;throw e;}return j;});});}
+
+function start(){
+  try{pin=localStorage.getItem(PIN_KEY)||"";}catch(e){}
+  fetch("gaps.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(g){GAPS=g.items||[];if(pin)load(true);else showGate();});
+}
+function showGate(msg){$("app").hidden=true;$("gate").hidden=false;$("pinmsg").textContent=msg||"";$("pin").focus();}
+$("pinform").addEventListener("submit",function(e){e.preventDefault();pin=$("pin").value.trim();if(!pin)return;$("pinmsg").textContent="Checking…";load(true);});
+function load(first){
+  return api("GET").then(function(j){
+    ANS={};(j.answers||[]).forEach(function(a){ANS[a.id]=a;});
+    try{localStorage.setItem(PIN_KEY,pin);}catch(e){}
+    $("gate").hidden=true;$("app").hidden=false;$("sync").textContent="Up to date";render();
+  }).catch(function(e){
+    if(e.status===401){try{localStorage.removeItem(PIN_KEY);}catch(x){}showGate(first&&$("pin").value?"That PIN didn't work.":"");}
+    else{$("sync").textContent="Offline, try again";if($("app").hidden)showGate("Couldn't connect. Try again.");}
+  });
+}
+
+function isAnswered(it){var a=ANS[it.id];return a&&!editing[it.id];}
+function cur(it){if(!draft[it.id]){var a=ANS[it.id]||{};draft[it.id]={values:Object.assign({},a.values||{}),note:a.note||""};}return draft[it.id];}
+function optionsOf(f){return f.options||[];}
+
+function fieldHtml(it,f){
+  var d=cur(it),v=d.values[f.key]||"",h='<div class="field"><div class="flabel" id="l-'+it.id+'-'+f.key+'">'+esc(f.label)+'</div>';
+  if(f.type==="text")return h+'<input type="text" data-it="'+it.id+'" data-f="'+f.key+'" value="'+esc(v)+'" placeholder="'+esc(f.ph||"")+'" aria-labelledby="l-'+it.id+'-'+f.key+'" maxlength="200"></div>';
+  if(f.type==="textarea")return h+'<textarea data-it="'+it.id+'" data-f="'+f.key+'" placeholder="'+esc(f.ph||"")+'" aria-labelledby="l-'+it.id+'-'+f.key+'" maxlength="600">'+esc(v)+'</textarea></div>';
+  var opts=optionsOf(f),isOther=v&&opts.indexOf(v)<0;
+  h+='<div class="chips" role="radiogroup" aria-labelledby="l-'+it.id+'-'+f.key+'">';
+  opts.forEach(function(o){h+='<button type="button" class="chip" role="radio" aria-checked="'+(v===o)+'" data-it="'+it.id+'" data-f="'+f.key+'" data-v="'+esc(o)+'">'+esc(o)+'</button>';});
+  h+='<button type="button" class="chip other" role="radio" aria-checked="'+(!!isOther||d["o-"+f.key]===true)+'" data-it="'+it.id+'" data-f="'+f.key+'" data-other="1">Other…</button></div>';
+  if(isOther||d["o-"+f.key]===true)h+='<div class="otherbox"><input type="text" data-it="'+it.id+'" data-f="'+f.key+'" data-otherin="1" value="'+esc(isOther?v:"")+'" placeholder="Type the answer" aria-label="Other answer for '+esc(f.label)+'" maxlength="200"></div>';
+  return h+'</div>';
+}
+function hasValue(it){var d=cur(it);return Object.keys(d.values).some(function(k){return String(d.values[k]).trim();})||String(d.note).trim();}
+function topHtml(it){
+  return '<div class="top">'+(it.img?'<img class="thumb" src="'+esc(it.img)+'" alt="" loading="lazy">':'<div class="thumb none" aria-hidden="true">◇</div>')+'<div><div class="title">'+esc(it.title)+'</div>'+(it.q?'<div class="q">'+esc(it.q)+'</div>':"")+(it.now?'<div class="now">Listed now: '+esc(it.now)+'</div>':"")+(it.url?'<a class="view" href="'+esc(it.url)+'" target="_blank" rel="noopener">View on bhlinen.com ↗</a>':"")+'</div></div>';
+}
+function openCard(it){
+  var d=cur(it),h='<section class="card" id="c-'+it.id+'">'+topHtml(it);
+  it.fields.forEach(function(f){h+=fieldHtml(it,f);});
+  h+='<details class="note"'+(d.note?" open":"")+'><summary>+ Add a note</summary><textarea data-it="'+it.id+'" data-note="1" placeholder="Anything else, or if colors differ" aria-label="Note" maxlength="800">'+esc(d.note)+'</textarea></details>';
+  h+='<div class="actions"><button class="save" type="button" data-save="'+it.id+'"'+(hasValue(it)?"":" disabled")+'>Save</button>'+(editing[it.id]?'<button class="edit" type="button" data-cancel="'+it.id+'">Cancel</button>':"")+'<span class="msg" id="m-'+it.id+'"></span></div>';
+  return h+'</section>';
+}
+function doneCard(it){
+  var a=ANS[it.id],lab={};it.fields.forEach(function(f){lab[f.key]=f.label;});
+  var rows=Object.keys(a.values||{}).filter(function(k){return String(a.values[k]).trim();}).map(function(k){return '<div><span class="msg">'+esc(lab[k]||k)+':</span> '+esc(a.values[k])+'</div>';}).join("");
+  if(a.note)rows+='<div><span class="msg">Note:</span> '+esc(a.note)+'</div>';
+  var st=a.status==="applied"?'<span class="status applied">On the store ✓</span>':'<span class="status saved">Saved '+esc(ago(a.savedAt))+' · waiting for review</span>';
+  return '<section class="card done">'+topHtml(it)+'<div class="sum">'+rows+'</div>'+st+(a.status==="applied"?"":'<button class="edit" type="button" data-edit="'+it.id+'">Change</button>')+'</section>';
+}
+function render(){
+  var open=GAPS.filter(function(it){return !isAnswered(it);}),done=GAPS.filter(isAnswered);
+  $("pdone").textContent=done.length;$("ptot").textContent=GAPS.length;$("pbar").style.width=(GAPS.length?Math.round(done.length/GAPS.length*100):0)+"%";
+  $("pleft").textContent=open.length?open.length+" to go":"All done";
+  var h="",sec=null;
+  if(!open.length)h='<div class="card allclear"><b>All answered. Thank you!</b>Soof will check these and update the store.</div>';
+  open.forEach(function(it){if(it.section!==sec){sec=it.section;h+='<h2>'+esc(sec)+' <small>'+open.filter(function(x){return x.section===sec;}).length+'</small></h2>';}h+=openCard(it);});
+  $("list").innerHTML=h;
+  $("donehead").hidden=!done.length;$("donect").textContent=done.length;
+  $("donelist").innerHTML=done.map(doneCard).join("");
+}
+function refreshSave(id){var it=GAPS.filter(function(x){return x.id===id;})[0],b=document.querySelector('[data-save="'+id+'"]');if(it&&b)b.disabled=!hasValue(it);}
+
+document.addEventListener("click",function(e){
+  var b=e.target.closest("button");if(!b)return;
+  var id=b.getAttribute("data-it");
+  if(id&&b.classList.contains("chip")){
+    var it=GAPS.filter(function(x){return x.id===id;})[0],d=cur(it),k=b.getAttribute("data-f");
+    if(b.hasAttribute("data-other")){d["o-"+k]=true;d.values[k]="";}
+    else{d["o-"+k]=false;d.values[k]=d.values[k]===b.getAttribute("data-v")?"":b.getAttribute("data-v");}
+    var y=window.scrollY;render();window.scrollTo(0,y);
+    if(b.hasAttribute("data-other")){var inp=document.querySelector('[data-otherin][data-it="'+id+'"][data-f="'+k+'"]');if(inp)inp.focus({preventScroll:true});}
+    return;
+  }
+  if(b.hasAttribute("data-save"))save(b.getAttribute("data-save"),b);
+  else if(b.hasAttribute("data-edit")){var eid=b.getAttribute("data-edit");editing[eid]=true;delete draft[eid];render();var c=$("c-"+eid);if(c)c.scrollIntoView({behavior:"smooth",block:"center"});}
+  else if(b.hasAttribute("data-cancel")){var cid=b.getAttribute("data-cancel");editing[cid]=false;delete draft[cid];render();}
+});
+document.addEventListener("input",function(e){
+  var el=e.target,id=el.getAttribute("data-it");if(!id)return;
+  var it=GAPS.filter(function(x){return x.id===id;})[0],d=cur(it);
+  if(el.hasAttribute("data-note"))d.note=el.value;else d.values[el.getAttribute("data-f")]=el.value;
+  refreshSave(id);
+});
+function save(id,btn){
+  var it=GAPS.filter(function(x){return x.id===id;})[0],d=cur(it),m=$("m-"+id),vals={};
+  Object.keys(d.values).forEach(function(k){var v=String(d.values[k]).trim();if(v)vals[k]=v;});
+  btn.disabled=true;m.className="msg";m.textContent="Saving…";
+  api("POST",{id:id,values:vals,note:String(d.note).trim()}).then(function(j){
+    ANS[id]=j.answer;editing[id]=false;delete draft[id];render();
+  }).catch(function(e){
+    btn.disabled=false;m.className="msg err";m.textContent=e.status===401?"PIN expired, reload the page.":"Didn't save. Check the connection and tap Save again.";
+  });
+}
+document.addEventListener("visibilitychange",function(){if(!document.hidden&&pin&&!$("app").hidden&&!Object.keys(editing).some(function(k){return editing[k];}))load();});
+start();
+})();
+</script>
+</body>
+</html>

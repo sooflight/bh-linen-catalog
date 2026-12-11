@@ -1,0 +1,660 @@
+{
+ "updated": "2026-12-11",
+ "items": [
+  {
+   "section": "Finish & origin · descriptions on hold",
+   "id": "brown-72",
+   "title": "Pure Linen 7.2 oz · Brown",
+   "q": "What finish does it ship in, and where are the yarn and the weave from?",
+   "fields": [
+    {
+     "key": "finish",
+     "label": "Finish",
+     "type": "chips",
+     "options": [
+      "Flat (unwashed, crisp)",
+      "Washed / softened",
+      "Stone washed",
+      "Sanforized"
+     ]
+    },
+    {
+     "key": "origin",
+     "label": "Origin",
+     "type": "chips",
+     "options": [
+      "Eastern Europe",
+      "Ireland",
+      "Lithuania",
+      "Italy",
+      "Woven in France",
+      "French yarn, woven in China",
+      "China",
+      "India"
+     ]
+    }
+   ],
+   "now": "Not in the catalog yet"
+  },
+  {
+   "section": "Finish & origin · descriptions on hold",
+   "id": "black-105",
+   "title": "Pure Linen 10.5 oz · Black",
+   "q": "No finish or origin recorded.",
+   "fields": [
+    {
+     "key": "finish",
+     "label": "Finish",
+     "type": "chips",
+     "options": [
+      "Flat (unwashed, crisp)",
+      "Washed / softened",
+      "Stone washed",
+      "Sanforized"
+     ]
+    },
+    {
+     "key": "origin",
+     "label": "Origin",
+     "type": "chips",
+     "options": [
+      "Eastern Europe",
+      "Ireland",
+      "Lithuania",
+      "Italy",
+      "Woven in France",
+      "French yarn, woven in China",
+      "China",
+      "India"
+     ]
+    }
+   ],
+   "img": "/imgs/p107.jpg",
+   "url": "https://bhlinen.com/products/100l-10-5oz-black",
+   "now": "10.5 oz/y² · 58\""
+  },
+  {
+   "section": "Finish & origin · descriptions on hold",
+   "id": "charcoal-105",
+   "title": "Pure Linen 10.5 oz · Dark Charcoal",
+   "q": "No finish recorded.",
+   "fields": [
+    {
+     "key": "finish",
+     "label": "Finish",
+     "type": "chips",
+     "options": [
+      "Flat (unwashed, crisp)",
+      "Washed / softened",
+      "Stone washed",
+      "Sanforized"
+     ]
+    }
+   ],
+   "img": "/imgs/p99.jpg",
+   "url": "https://bhlinen.com/products/pure-linen-fabric-10-5oz-dark-charcoal",
+   "now": "10.5 oz/y² · 57\" · France · LSP-L105"
+  },
+  {
+   "section": "Finish & origin · descriptions on hold",
+   "id": "france-105",
+   "title": "Pure Linen 10.5 oz · the 'France' colors",
+   "q": "Off-White PFD, White, Golden Hour, Navy, Oatmeal, Olive, Sage, Spa and Yellow are listed as origin France. Woven in France, or French yarn woven elsewhere?",
+   "fields": [
+    {
+     "key": "origin",
+     "label": "Origin",
+     "type": "chips",
+     "options": [
+      "Woven in France",
+      "French yarn, woven in China",
+      "French yarn, woven elsewhere"
+     ]
+    }
+   ],
+   "img": "/imgs/p101.jpg",
+   "url": "https://bhlinen.com/products/navy-pure-linen-105oz",
+   "now": "10.5 oz/y² · 58\" · Flat / Softened · France · LSP-L105"
+  },
+  {
+   "section": "Finish & origin · descriptions on hold",
+   "id": "crinkled-gauze",
+   "title": "Pure Linen Crinkled Gauze 3.5 oz",
+   "q": "Finish, origin and color are all missing.",
+   "fields": [
+    {
+     "key": "finish",
+     "label": "Finish",
+     "type": "chips",
+     "options": [
+      "Flat (unwashed, crisp)",
+      "Washed / softened",
+      "Stone washed",
+      "Sanforized"
+     ]
+    },
+    {
+     "key": "origin",
+     "label": "Origin",
+     "type": "chips",
+     "options": [
+      "Eastern Europe",
+      "Ireland",
+      "Lithuania",
+      "Italy",
+      "Woven in France",
+      "French yarn, woven in China",
+      "China",
+      "India"
+     ]
+    },
+    {
+     "key": "color",
+     "label": "Color",
+     "type": "chips",
+     "options": [
+      "Natural",
+      "Ivory",
+      "White",
+      "Off-White"
+     ]
+    }
+   ],
+   "img": "/imgs/p129.jpg",
+   "url": "https://bhlinen.com/products/linen-crinkled-gauze",
+   "now": "3.5 oz/y² · 53\" · LSG-CGZ3"
+  },
+  {
+   "section": "Finish & origin · descriptions on hold",
+   "id": "lc-147",
+   "title": "Linen/Cotton 14.7 oz · Mixed Natural",
+   "q": "There's an option called 'Pre-washed/undertoned'. What is it? And is the width 51\" washed and 60\" flat?",
+   "fields": [
+    {
+     "key": "prewashed",
+     "label": "What 'Pre-washed/undertoned' means",
+     "type": "text"
+    },
+    {
+     "key": "width",
+     "label": "51\" washed / 60\" flat?",
+     "type": "chips",
+     "options": [
+      "Yes, correct",
+      "No"
+     ]
+    }
+   ],
+   "img": "/imgs/p241.jpg",
+   "url": "https://bhlinen.com/products/linen-cotton-blend-14oz-mixed-natural",
+   "now": "14.5 oz/y² · 51\"/60\" · Flat / Washed / Pre-Shrunk · Eastern Europe · LSB-LC14"
+  },
+  {
+   "section": "Finish & origin · descriptions on hold",
+   "id": "lc-stretch",
+   "title": "Linen/Cotton Stretch · tweeds, Dusty Rose, Ivory PFD",
+   "q": "What's the stretch fiber and roughly what %? Is Ivory PFD flat or washed?",
+   "fields": [
+    {
+     "key": "fiber",
+     "label": "Stretch fiber",
+     "type": "chips",
+     "options": [
+      "Spandex / elastane",
+      "Polyester"
+     ]
+    },
+    {
+     "key": "pct",
+     "label": "Stretch %",
+     "type": "chips",
+     "options": [
+      "2%",
+      "3%",
+      "4%",
+      "5%"
+     ]
+    },
+    {
+     "key": "pfd",
+     "label": "Ivory PFD finish",
+     "type": "chips",
+     "options": [
+      "Flat (unwashed, crisp)",
+      "Washed / softened"
+     ]
+    }
+   ],
+   "img": "/imgs/p257.jpg",
+   "url": "https://bhlinen.com/products/stretch-white-linen-ivory-pfd",
+   "now": "5 oz/y² · 46\" · China · LSB-LCS1"
+  },
+  {
+   "section": "Finish & origin · descriptions on hold",
+   "id": "tweed-5tone",
+   "title": "Matched Yarn-Dyed Stripe · 5-Tone Tweed",
+   "q": "It has one option but the finish field says both Flat and Washed. Which one ships?",
+   "fields": [
+    {
+     "key": "finish",
+     "label": "Finish",
+     "type": "chips",
+     "options": [
+      "Flat (unwashed, crisp)",
+      "Washed / softened"
+     ]
+    }
+   ],
+   "img": "/imgs/p153.jpg",
+   "url": "https://bhlinen.com/products/pure-linen-irish-matched-yarn-dyed-stripe-5-tone-tweed-lny-irst",
+   "now": "4.5 oz/y² · 60\" · Flat / Washed · Ireland · LNY-IRST"
+  },
+  {
+   "section": "Finish & origin · descriptions on hold",
+   "id": "houndstooth-checker",
+   "title": "Houndstooth Checker · all 4 colors",
+   "q": "Navy, Turquoise, Black and Black/Slate have no finish recorded. If they differ, say so in the note.",
+   "fields": [
+    {
+     "key": "finish",
+     "label": "Finish",
+     "type": "chips",
+     "options": [
+      "Flat (unwashed, crisp)",
+      "Washed / softened"
+     ]
+    }
+   ],
+   "img": "/imgs/p223.jpg",
+   "url": "https://bhlinen.com/products/hargtooth-checker-navy-white",
+   "now": "10.5 oz/y² · 56\"/57\""
+  },
+  {
+   "section": "Finish & origin · descriptions on hold",
+   "id": "windmill-bs",
+   "title": "Windmill Interwoven 2-Tone · Black and Slate",
+   "q": "No finish recorded.",
+   "fields": [
+    {
+     "key": "finish",
+     "label": "Finish",
+     "type": "chips",
+     "options": [
+      "Flat (unwashed, crisp)",
+      "Washed / softened"
+     ]
+    }
+   ],
+   "img": "/imgs/p232.jpg",
+   "url": "https://bhlinen.com/products/zigzag-black-slate",
+   "now": "12 oz/y² · 56\""
+  },
+  {
+   "section": "Specs",
+   "id": "pl-128",
+   "title": "Pure Linen 12.8 oz · Natural",
+   "q": "Price per yard, width and finish? Is it European flax?",
+   "fields": [
+    {
+     "key": "price",
+     "label": "Price per yard",
+     "type": "text",
+     "ph": "$"
+    },
+    {
+     "key": "width",
+     "label": "Width",
+     "type": "chips",
+     "options": [
+      "54\"",
+      "56\"",
+      "58\"",
+      "60\""
+     ]
+    },
+    {
+     "key": "finish",
+     "label": "Finish",
+     "type": "chips",
+     "options": [
+      "Flat (unwashed, crisp)",
+      "Washed / softened",
+      "Stone washed",
+      "Sanforized"
+     ]
+    },
+    {
+     "key": "euro",
+     "label": "100% European flax?",
+     "type": "chips",
+     "options": [
+      "Yes",
+      "No",
+      "Not sure"
+     ]
+    }
+   ],
+   "img": "/imgs/p108.jpg",
+   "url": "https://bhlinen.com/products/pure-linen-12-8-oz-y-natural",
+   "now": "12 oz/y² · 56\" · Softened · Eastern Europe · LSP-L128"
+  },
+  {
+   "section": "Specs",
+   "id": "shadow-3tone",
+   "title": "Shadow Stripe 3-Tone",
+   "q": "What's the fabric code?",
+   "fields": [
+    {
+     "key": "code",
+     "label": "Fabric code",
+     "type": "text",
+     "ph": "e.g. LNY-XXXX"
+    }
+   ],
+   "img": "/imgs/p166.jpg",
+   "url": "https://bhlinen.com/products/shadow-stripe",
+   "now": "5 oz/y² · 57\""
+  },
+  {
+   "section": "Specs",
+   "id": "jacquard-3tone",
+   "title": "3-Tone Jacquard Stripe",
+   "q": "The listing code LNY-JQDB looks wrong. What's the real one?",
+   "fields": [
+    {
+     "key": "code",
+     "label": "Fabric code",
+     "type": "text",
+     "ph": "e.g. LNY-XXXX"
+    }
+   ],
+   "img": "/imgs/p181.jpg",
+   "url": "https://bhlinen.com/products/pure-linen-lithuanian-3tone-jacquard-stripe-natural-blue",
+   "now": "5.5 oz/y² · 65\" · Flat · Lithuania · LNY-JS35"
+  },
+  {
+   "section": "Specs",
+   "id": "stitch-stripe",
+   "title": "Stitch Stripe Jacquard (LNJ-SSJN)",
+   "q": "Please confirm weight, width and fiber.",
+   "fields": [
+    {
+     "key": "weight",
+     "label": "Weight",
+     "type": "chips",
+     "options": [
+      "7 oz",
+      "8 oz",
+      "9 oz"
+     ]
+    },
+    {
+     "key": "width",
+     "label": "Width",
+     "type": "chips",
+     "options": [
+      "58\"",
+      "60\"",
+      "62\""
+     ]
+    },
+    {
+     "key": "fiber",
+     "label": "Fiber",
+     "type": "chips",
+     "options": [
+      "100% linen",
+      "Linen/cotton"
+     ]
+    }
+   ],
+   "img": "/imgs/p222.jpg",
+   "url": "https://bhlinen.com/products/pure-linen-stitch-stripe-jacquard-fabric-natural-lnj-lssj",
+   "now": "8 oz/y² · 60\" · Washed · England · LNJ-SSJN"
+  },
+  {
+   "section": "Specs",
+   "id": "melange-6",
+   "title": "2-Tone Melange 6 oz",
+   "q": "What's the width?",
+   "fields": [
+    {
+     "key": "width",
+     "label": "Width",
+     "type": "chips",
+     "options": [
+      "56\"",
+      "57\"",
+      "58\"",
+      "60\""
+     ]
+    }
+   ],
+   "img": "/imgs/p143.jpg",
+   "url": "https://bhlinen.com/products/pure-linen-fabric-2-tone-melange-6-oz-y-lsp-l060m-grey-ivory",
+   "now": "6 oz/y² · 58\" · Softened · Ireland · LSP-L060M"
+  },
+  {
+   "section": "Specs",
+   "id": "hb-ivory",
+   "title": "Herringbone 5.5 oz · Ivory",
+   "q": "Pure linen or a blend?",
+   "fields": [
+    {
+     "key": "fiber",
+     "label": "Fiber",
+     "type": "chips",
+     "options": [
+      "100% linen",
+      "Linen/cotton",
+      "Linen/rayon"
+     ]
+    }
+   ],
+   "img": "/imgs/p192.jpg",
+   "url": "https://bhlinen.com/products/pure-linen-herringbone-lnj-hbiv",
+   "now": "5.5 oz/y² · 60\" · Flat · China · LNJ-HBIV"
+  },
+  {
+   "section": "Swatch cards",
+   "id": "cards-odd",
+   "title": "Are these on the printed cards?",
+   "q": "Each color sits on its weight's card.",
+   "fields": [
+    {
+     "key": "l53",
+     "label": "5.3 oz Light Mixed-Natural (5.5 card)",
+     "type": "chips",
+     "options": [
+      "On the card",
+      "Not on it"
+     ]
+    },
+    {
+     "key": "b72",
+     "label": "7.2 oz Brown (7 oz card)",
+     "type": "chips",
+     "options": [
+      "On the card",
+      "Not on it"
+     ]
+    },
+    {
+     "key": "t75",
+     "label": "7.5 oz Teal (7 oz card)",
+     "type": "chips",
+     "options": [
+      "On the card",
+      "Not on it"
+     ]
+    },
+    {
+     "key": "bk105",
+     "label": "10.5 oz Black (10.5 card)",
+     "type": "chips",
+     "options": [
+      "On the card",
+      "Not on it"
+     ]
+    },
+    {
+     "key": "dc105",
+     "label": "10.5 oz Dark Charcoal (10.5 card)",
+     "type": "chips",
+     "options": [
+      "On the card",
+      "Not on it"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Swatch cards",
+   "id": "cards-55new",
+   "title": "Newest 5.5 oz colors: on the 5.5 card?",
+   "q": "",
+   "fields": [
+    {
+     "key": "forest",
+     "label": "Forest Green",
+     "type": "chips",
+     "options": [
+      "On the card",
+      "Not on it"
+     ]
+    },
+    {
+     "key": "royal",
+     "label": "Royal Purple",
+     "type": "chips",
+     "options": [
+      "On the card",
+      "Not on it"
+     ]
+    },
+    {
+     "key": "cobalt",
+     "label": "Cobalt Blue",
+     "type": "chips",
+     "options": [
+      "On the card",
+      "Not on it"
+     ]
+    },
+    {
+     "key": "pebble",
+     "label": "Pebble",
+     "type": "chips",
+     "options": [
+      "On the card",
+      "Not on it"
+     ]
+    },
+    {
+     "key": "turmeric",
+     "label": "Turmeric",
+     "type": "chips",
+     "options": [
+      "On the card",
+      "Not on it"
+     ]
+    },
+    {
+     "key": "cumin",
+     "label": "Cumin",
+     "type": "chips",
+     "options": [
+      "On the card",
+      "Not on it"
+     ]
+    }
+   ],
+   "img": "/imgs/p31.jpg",
+   "url": "https://bhlinen.com/products/pure-linen-fabric-5-5-oz-y-cumin",
+   "now": "5.5 oz/y² · 56\" · Stone Washed · France (yarn) · China (woven) · LSP-L055"
+  },
+  {
+   "section": "Swatch cards",
+   "id": "launches",
+   "title": "New fabrics: when do they launch?",
+   "q": "They need swatches set up first.",
+   "fields": [
+    {
+     "key": "gingham",
+     "label": "Silk Gingham Red",
+     "type": "chips",
+     "options": [
+      "This month",
+      "January",
+      "February",
+      "Later",
+      "Not launching"
+     ]
+    },
+    {
+     "key": "dupioni",
+     "label": "Silk Dupioni",
+     "type": "chips",
+     "options": [
+      "This month",
+      "January",
+      "February",
+      "Later",
+      "Not launching"
+     ]
+    },
+    {
+     "key": "l17",
+     "label": "Pure Linen 17 oz A/B",
+     "type": "chips",
+     "options": [
+      "This month",
+      "January",
+      "February",
+      "Later",
+      "Not launching"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Swatch cards",
+   "id": "print-run",
+   "title": "Next swatch card print run",
+   "q": "When is it? We'd like to add a reorder QR code.",
+   "fields": [
+    {
+     "key": "when",
+     "label": "Next print run",
+     "type": "chips",
+     "options": [
+      "This month",
+      "January",
+      "February",
+      "Spring",
+      "No plan yet"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Care",
+   "id": "care",
+   "title": "Care instructions",
+   "q": "Product pages will link to one care page. What should it say?",
+   "fields": [
+    {
+     "key": "linen",
+     "label": "Pure linen: wash and dry",
+     "type": "textarea",
+     "ph": "e.g. Machine wash cold, gentle. Line dry or tumble low. Iron damp."
+    },
+    {
+     "key": "blend",
+     "label": "Blends: anything different?",
+     "type": "textarea"
+    }
+   ]
+  }
+ ]
+}
