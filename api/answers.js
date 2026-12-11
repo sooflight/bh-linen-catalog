@@ -2,7 +2,8 @@
 // GET  /api/answers            -> all saved answers (needs x-pin header)
 // POST /api/answers {id, values, note}          -> save an answer (status "saved")
 // POST /api/answers {id, action: "applied", by} -> mark an answer pushed to Shopify
-import { put, list, get } from '@vercel/blob';
+// POST /api/answers {id, action: "delete"}      -> remove an answer
+import { put, list, get, del } from '@vercel/blob';
 
 const ID = /^[a-z0-9-]{2,40}$/;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -46,6 +47,10 @@ export default async function handler(req, res) {
       const prev = (await readJson(path).catch(() => null)) || {};
       const now = new Date().toISOString();
       let rec;
+      if (body.action === 'delete') {
+        await del(path).catch(() => {});
+        return res.status(200).json({ ok: true, deleted: id });
+      }
       if (body.action === 'applied') {
         if (!prev.id) return res.status(404).json({ error: 'No answer saved yet' });
         rec = { ...prev, status: 'applied', appliedAt: now, appliedBy: String(body.by || 'Claude').slice(0, 40), result: String(body.result || '').slice(0, 300) };
